@@ -168,7 +168,9 @@
       const homeLabel = document.getElementById('homeRetroProgressLabel');
       if (homeFill && homeLabel) {
         homeFill.style.width = pct + "%";
-        homeLabel.textContent = `🎮 Retro 365 · día ${unlockedDays.length} de ${totalDays} (${pct}%)`;
+        homeLabel.textContent = unlockedDays.length
+          ? `🎮 Retro 365 · día ${unlockedDays.length} de ${totalDays} (${pct}%)`
+          : '🎮 Retro 365 · arranca en enero de 2027';   // 06/12: antes de empezar decía «día 0 de 365 (0%)»
       }
       renderRetro365HomePreview(pct);
       renderRandomBuildFact();
